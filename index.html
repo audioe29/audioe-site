@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AUDIOE — Immersive AR/VR & AI Learning</title>
+  <meta name="description" content="AUDIOE — deep-tech learning platform for AR/VR, AI, hands-on kits, internships and personalized learning." />
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent1:linear-gradient(135deg,#5eead4 0%,#60a5fa 50%,#a78bfa 100%);
+      --glass: rgba(255,255,255,0.03);
+      --glass-strong: rgba(255,255,255,0.06);
+      --radius:16px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:radial-gradient(1000px 400px at 10% 10%, rgba(99,102,241,0.08), transparent), var(--bg); color:#e6eef8;}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;gap:20px;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand .logo{width:56px;height:56px;border-radius:12px;background:var(--accent1);display:flex;align-items:center;justify-content:center;font-weight:700;color:#021124}
+    .brand h1{font-size:20px;margin:0}
+    nav{display:flex;gap:14px;align-items:center}
+    .btn{background:var(--glass);padding:10px 14px;border-radius:12px;font-weight:600}
+    .cta{background:linear-gradient(90deg,#60a5fa,#a78bfa);padding:10px 16px;border-radius:12px;color:#021124;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;margin-top:28px;align-items:center}
+    .eyebrow{color:var(--muted);font-size:13px;margin-bottom:12px}
+    h2{font-size:36px;margin:0 0 12px 0;line-height:1.05}
+    p.lead{color:var(--muted);margin:0 0 20px 0}
+    .actions{display:flex;gap:12px;margin-top:6px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:14px;box-shadow: 0 6px 30px rgba(2,6,23,0.6);}
+
+    /* Feature list */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+    .feature{background:var(--card);padding:18px;border-radius:12px}
+    .feature h4{margin:0 0 6px 0}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    /* Showcase */
+    .showcase{background:linear-gradient(180deg, rgba(10,12,20,0.3), rgba(10,12,20,0.15));border-radius:14px;padding:14px}
+    .video-placeholder{height:240px;border-radius:10px;background:linear-gradient(90deg, rgba(96,165,250,0.06), rgba(167,139,250,0.04));display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+
+    /* Footer */
+    footer{margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:620px){
+      .features{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      .brand h1{font-size:18px}
+      h2{font-size:26px}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass-strong);font-weight:600}
+
+    /* nice code block for mission */
+    pre{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">AE</div>
+        <div>
+          <h1>AUDIOE</h1>
+          <div class="muted" style="font-size:13px">Immersive AR/VR • AI • Hands-on Kits • Internships</div>
+        </div>
+      </div>
+      <nav>
+        <a class="btn">Products</a>
+        <a class="btn">Internships</a>
+        <a class="btn">Labs</a>
+        <a class="cta">Apply Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow pill">For 1st—3rd year students • Campus cohorts</div>
+          <h2>Learn by building — AR/VR projects, AI models and real startup experience.</h2>
+          <p class="lead">AUDIOE makes deep-tech approachable: step-by-step labs, curated project kits, mentorship and internships that take you from concept to portfolio-ready product.</p>
+          <div class="actions">
+            <a class="cta">Get Started — Free Trial</a>
+            <a class="btn">View Programs</a>
+          </div>
+
+          <div class="features" style="margin-top:20px">
+            <div class="feature">
+              <h4>Hands-on Kits</h4>
+              <p>Hardware + curriculum to build real AR/VR experiences and prototypes.</p>
+            </div>
+            <div class="feature">
+              <h4>AR/VR Labs</h4>
+              <p>Guided labs that teach spatial design, interaction and UX for immersive apps.</p>
+            </div>
+            <div class="feature">
+              <h4>AI Assistants</h4>
+              <p>Personalized AI tutors and chatbots that adapt to your learning style.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:22px" class="card">
+            <strong>Upcoming cohort:</strong>
+            <div class="muted" style="margin-top:8px">Apply for the 6-week internship to build a portfolio project with mentor guidance.</div>
+            <pre style="margin-top:12px">Reference ID: AUDIOE-INT-2025-01
+Duration: 6 weeks
+Eligibility: 1st — 3rd Year students</pre>
+          </div>
+        </div>
+
+        <aside class="showcase card">
+          <div style="display:flex;gap:12px;align-items:center;justify-content:space-between">
+            <div>
+              <h3 style="margin:0">AR Demo Kit — Preview</h3>
+              <div class="muted" style="font-size:13px;margin-top:6px">Interactive preview of a sample lesson and learning path.</div>
+            </div>
+            <div class="pill">Demo</div>
+          </div>
+
+          <div style="margin-top:14px" class="video-placeholder">Video / Interactive Canvas Placeholder</div>
+
+          <div style="display:flex;gap:8px;margin-top:12px;justify-content:space-between;align-items:center">
+            <div style="font-size:13px" class="muted">Starter kit price &amp; academic discounts available.</div>
+            <div style="display:flex;gap:8px">
+              <a class="btn">Download Brochure</a>
+              <a class="cta">Request Quote</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section style="margin-top:32px">
+        <h3 style="margin:0 0 12px 0">Why AUDIOE?</h3>
+        <p class="muted">We combine curriculum, hardware kits, and mentorship so students learn by doing — from logical foundations to deployment-ready projects. Ideal for hackathons, college credit, and startup-ready portfolios.</p>
+
+        <div style="display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:18px;align-items:start">
+          <div class="card">
+            <h4 style="margin-top:0">Programs & Pathways</h4>
+            <ul style="margin:6px 0 0 18px;color:var(--muted)">
+              <li>Foundations: Logic, Spatial Math, Interaction Design</li>
+              <li>Intermediate: AR toolchains, Computer Vision basics, 3D interaction</li>
+              <li>Advanced: Full-stack XR apps, AI model integration, deployment</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h4 style="margin-top:0">Mentorship</h4>
+            <p class="muted" style="margin:6px 0 0">Each intern is paired with an industry mentor and receives weekly code reviews and demo feedback.</p>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:26px;display:flex;gap:18px;flex-wrap:wrap">
+        <div class="card" style="flex:1;min-width:260px">
+          <h4 style="margin-top:0">For Educators</h4>
+          <p class="muted">Turn-key labs and bulk licensing for classrooms — LMS-ready content and teacher guides.</p>
+        </div>
+        <div class="card" style="flex:1;min-width:260px">
+          <h4 style="margin-top:0">For Students</h4>
+          <p class="muted">Micro-certificates, project reviews, and internship placements to build career-ready portfolios.</p>
+        </div>
+        <div class="card" style="flex:1;min-width:260px">
+          <h4 style="margin-top:0">For Collaborators</h4>
+          <p class="muted">Partner on research, licensing, and campus events. Custom programs available.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <div style="font-weight:700">AUDIOE</div>
+        <div class="muted" style="font-size:13px">Deep-tech learning • AR/VR • AI • Hands-on</div>
+      </div>
+      <div style="text-align:right">
+        <div class="muted" style="font-size:13px">Email: hello@audioe.example</div>
+        <div class="muted" style="font-size:13px">© AUDIOE 2025</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Small interactive touches — replace any placeholder actions with real links
+    document.querySelectorAll('.cta').forEach(el=>el.addEventListener('click', ()=>{
+      alert('This would navigate to the sign-up / application form. Replace with a real link.');
+    }));
+    document.querySelectorAll('.btn').forEach(el=>el.addEventListener('click', ()=>{
+      alert('Replace this placeholder action with a link to the relevant page.');
+    }));
+  </script>
+</body>
+</html>
